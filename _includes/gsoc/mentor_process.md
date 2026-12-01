@@ -9,16 +9,14 @@ assign yourself
 <span>{% include icons/chat.svg %} When students get in touch with you
 in the issue, help them
 
-<span>{% include icons/file.svg %} Between *March 16 and March 31, 2026*
-students have to submit a
-[proposal](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/)
-for your project to the
-[GSoC program site](https://summerofcode.withgoogle.com/). Help them
+<span>{% include icons/file.svg %} During the proposal period, students
+submit a [proposal](https://google.github.io/gsocguides/student/writing-a-proposal)
+for your project on the [GSoC program site](https://summerofcode.withgoogle.com/). Help them.
 
-<span>{% include icons/google.svg %} On *April 30, 2026* Google will
-announce accepted student proposals
+<span>{% include icons/google.svg %} Google will announce accepted student
+proposals on the [official GSoC timeline](https://developers.google.com/open-source/gsoc/timeline).
 
-<span>{% include icons/computer.svg %} If one of your students
+<span>{% include icons/computer.svg %} If one of your students'
 proposals makes the cut, GSoC starts and runs all
 [summer](https://developers.google.com/open-source/gsoc/timeline)!
 

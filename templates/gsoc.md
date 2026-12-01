@@ -1,4 +1,3 @@
-Putting Google Summer of Code project proposals on [Google Melange](https://www.google-melange.com/archive/) has been phased out. The below info is still a useful framework.
 To get started, you can use this template to structure your proposal, but don't worry, you don't have to stick to this template one by one:
 
   **Introduction:** Your software project should solve a clearly defined problem.
@@ -24,7 +23,8 @@ To get started, you can use this template to structure your proposal, but don't 
 
   **About me:** Write a few lines about you and provide contact information.
 
- (Thanks to Teo Mrnjavac for the awesome [blog article](http://teom.org/blog/kde/how-to-write-a-kick-ass-proposal-for-google-summer-of-code/))
+ (Thanks to Teo Mrnjavac for the awesome [blog article](https://web.archive.org/web/20200402151406/http://teom.org/blog/kde/how-to-write-a-kick-ass-proposal-for-google-summer-of-code/))
 
 There are plenty of blog articles out there on how to write a good GSoC proposal.
-Contact your mentor early and to get to know them and their expectations. Just copying and pasting the description from the mentoring project issue won't work!
+
+Contact your mentor early to get to know them and their expectations. Just copying and pasting the description from the mentoring project issue won't work!

@@ -12,6 +12,7 @@ copyright: 'Copyright &copy; 2015-2026 openSUSE. All Rights Reserved.'
 github_organization: openSUSE
 github_repository: mentoring
 github_url: "https://github.com/openSUSE/mentoring"
+url: "https://101.opensuse.org"
 piwik_site_id: 34
 plugins:
   - jekyll-redirect-from

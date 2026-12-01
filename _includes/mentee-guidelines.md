@@ -21,9 +21,10 @@ know/do to become a Free Software hacker!
   aspect of this process. Introduce yourself on our
   [mailing list](mailto: opensuse-project@opensuse.org)
   ("Hey I'm thinking about becoming a mentee in 101 and I'm not
-  sure about XXX and have questions about YYY"), tweet us at
-  [@opensuse](https://twitter.com/@opensuse),
-  chat with us on [IRC](irc://irc.opensuse.org/openSUSE-project) and if you're
+  sure about XXX and have questions about YYY"), find us on X at
+  [@opensuse](https://x.com/opensuse),
+  chat with us on [Matrix](https://chat.opensuse.org) or
+  [IRC](irc://irc.opensuse.org/openSUSE-project), and if you're
   already sure about your project, introduce yourself to the mentor directly.
   And even if you're not sure that you want to do this at all, come talk
   to us and we will find out together if this is for you or not.
