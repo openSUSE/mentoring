@@ -2,6 +2,7 @@
 img: openSUSE.png
 title: Others
 type: project
+fallback: true
 technologies: [FOSS, Programming, Ruby, Linux]
 website: http://opensuse.org
 github: https://github.com/openSUSE
