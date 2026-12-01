@@ -12,7 +12,7 @@ Project sizes are labeled so you can find one that fits your availability:
 
 Click **More Details** on any project to see the full description and connect with its mentor through GitHub.
 
-Have questions? Reach out on our [mailing list](mailto:opensuse-project@opensuse.org) or find us on [Matrix](https://matrix.to/#/#project:opensuse.org).
+Have questions? Reach out on our [mailing list](mailto:opensuse-project@opensuse.org) or find us on [Matrix](https://chat.opensuse.org).
 
 Get started with Free Software, now!
 
