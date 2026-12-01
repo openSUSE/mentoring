@@ -64,6 +64,6 @@ Here is our guide for mentors — what we think matters, our best practices, and
   This guide is not a rulebook. There are many great resources on
   mentoring out there. Read widely and develop your own style.
 
-* [GNOME mentoring guidelines](https://people.gnome.org/~federico/docs/summer-of-code-mentoring-howto/)
+* [GNOME mentoring guidelines](https://wiki.gnome.org/Outreach/SummerOfCode/Mentors)
 * [KDE mentoring guidelines](https://community.kde.org/Mentoring)
 * [Google Summer of Code Mentor Guide](https://google.github.io/gsocguides/mentor/)

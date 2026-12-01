@@ -16,8 +16,8 @@ Have questions? Reach out on our [mailing list](mailto:opensuse-project@opensuse
 
 Get started with Free Software, now!
 
-And if you have questions, we are here to help you! Tweet us at
-[@opensuse](https://x.com/@opensuse){:target="_blank"}
+And if you have questions, we are here to help you! Find us on X at
+[@opensuse](https://x.com/opensuse){:target="_blank"}
 or write to our [mailing list](mailto:opensuse-project@opensuse.org).
 {:.lead}
 

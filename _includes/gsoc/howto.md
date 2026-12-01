@@ -13,13 +13,13 @@ project description.
 or comment directly on the GitHub issue to connect with the mentor.
 
 <span>{% include icons/pencil.svg %} Once you have found a project and mentor,
-write a [project proposal](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/).
+write a [project proposal](https://google.github.io/gsocguides/student/writing-a-proposal).
 
 <span>{% include icons/send.svg %} Submit your project proposal on the
-[GSoC program site](https://summerofcode.withgoogle.com/) during the **the proposal period**.
+[GSoC program site](https://summerofcode.withgoogle.com/) during the proposal period.
 
-<span>{% include icons/google.svg %} On **April 30, 2026** Google will
-announce accepted mentee proposals.
+<span>{% include icons/google.svg %} Google will announce accepted mentee proposals
+on the [official GSoC timeline](https://developers.google.com/open-source/gsoc/timeline).
 
 <span>{% include icons/computer.svg %} Code the
 [summer](https://developers.google.com/open-source/gsoc/timeline) away.
